@@ -35,8 +35,8 @@
     "yup": "^0.32.9"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "test:noWatch": "npm run test -- --watchAll=false",
     "test:coverage": "react-scripts test --watchAll=false --coverage --testResultsProcessor jest-sonar-reporter",

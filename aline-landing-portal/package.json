@@ -47,11 +47,11 @@
     "yup": "^0.32.9"
   },
   "scripts": {
-    "start": "craco start",
-    "build": "craco build",
-    "build:dev": "env-cmd -f .env.dev npm run build",
-    "build:staging": "env-cmd -f .env.staging npm run build",
-    "build:prod": "env-cmd -f .env.prod npm run build",
+    "start": "node init && craco start",
+    "build": "node init && craco build",
+    "build:dev": "node init && env-cmd -f .env.dev npm run build",
+    "build:staging": "node init && env-cmd -f .env.staging npm run build",
+    "build:prod": "node init && env-cmd -f .env.prod npm run build",
     "lint": "eslint src/",
     "lint:fix": "eslint src/ --fix",
     "test": "jest",
